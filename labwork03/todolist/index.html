@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="todo-app">
+        <div class="todo-header">
+            <h1>Список завдань</h1>
+        <p>Простий менеджер завдань</p>
+        </div>
+
+        <div class="todo-input-block">
+            <input 
+                type="text" 
+                id="taskInput" 
+                placeholder="Введіть завдання"
+                maxlength="120" 
+            >
+            <button id="addTaskBtn">Додати</button>
+        </div>
+
+        <div class="todo-filters">
+            <button class="filter-btn active" data-filter="all">Усі</button>
+            <button class="filter-btn" data-filter="active">Активні</button>
+            <button class="filter-btn" data-filter="completed">Завершені</button>
+        </div>
+
+        <div class="todo-info">
+            <span id="taskCounter">Усього: 0</span>
+            <button id="clearDoneBtn" class="clear-btn">Очистити завершені</button>
+        </div>
+
+        <div class="task-list" id="taskList"></div>
+    </main>
+   <script src="script.js"></script> 
+</body>
+</html>
